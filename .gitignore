@@ -1,0 +1,18 @@
+# Go
+backend/portfolio.db
+backend/uploads/
+dist/
+
+# Node
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
